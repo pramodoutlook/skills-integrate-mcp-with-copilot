@@ -29,6 +29,49 @@ A web application for Mergington High School that lets users view extracurricula
 | `.github/` | Exercise steps and workflows |
 | `.vscode/mcp.json` | GitHub MCP server configuration |
 
+## Git commands
+
+Clone the repository:
+
+```bash
+git clone https://github.com/pramodoutlook/skills-integrate-mcp-with-copilot.git
+cd skills-integrate-mcp-with-copilot
+```
+
+Create a branch for your change:
+
+```bash
+git switch -c my-change
+```
+
+Review and commit:
+
+```bash
+git status
+git diff
+git add <file>
+git commit -m "Describe the change"
+```
+
+Push the branch, then open a pull request on GitHub:
+
+```bash
+git push -u origin my-change
+```
+
+Get the latest changes from `main`:
+
+```bash
+git switch main
+git pull
+```
+
+View recent history:
+
+```bash
+git log --oneline -10
+```
+
 ## Running locally
 
 ```bash
